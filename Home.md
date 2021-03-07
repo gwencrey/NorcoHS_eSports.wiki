@@ -1,3 +1,3 @@
 # Welcome to the NorcoHS_eSports wiki!
 
-## See page tree for details.
+## See page tree for detailed info pages ▶️ 
