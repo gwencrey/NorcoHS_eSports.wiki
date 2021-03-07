@@ -1,5 +1,3 @@
-# Player Conduct
-
 ## Discord
 
 Discord is our main communication platform. Chats and default streaming will take place here. 
