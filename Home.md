@@ -1,3 +1,5 @@
-# Welcome to the NorcoHS_eSports wiki!
+## Welcome to the Norco High School eSports wiki!
 
-## See page tree for detailed info pages ▶️ 
+> Your coach is Irving Ayala (@fawkes)
+
+### See page tree for detailed info pages ▶️ 
