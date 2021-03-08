@@ -25,3 +25,6 @@ Have a positive attitude! Passion is encouraged but should be appropriate. If an
 
 Show good sportsmanship! Congratulate and/or thank the other team after each match. Think of it as shaking hands at the end of a match. This is expected.
 
+## Mid-game Interruptions
+
+Given that many of us are currently playing from home where interruptions often happen unexpectedly, consider your teammates. Be considerate of your teammates time and efforts. Players may be subbed if the team or coach doesn't feel that a player is giving a game its due attention.
