@@ -1,5 +1,9 @@
 ## Welcome to the Norco High School eSports wiki!
 
-> Your coach is Irving Ayala (@fawkes)
+Your coach is Irving Lopez (@fawkes). 
 
-### See page tree for detailed info pages ▶️ 
+
+
+
+> Find detailed info about our program in the pages listed in the page tree ▶️ 
+
