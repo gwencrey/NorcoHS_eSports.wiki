@@ -1,4 +1,4 @@
-# Spring 2021 Schedule
+## Spring 2021 Schedule
 
 All games start at 4pm local time
 
@@ -6,5 +6,5 @@ All games start at 4pm local time
 * Wednesday: Smite
 * Thursday: Rocket League and Madden 
 
-# Fall 2021 Schedule
+## Fall 2021 Schedule
 TBD
