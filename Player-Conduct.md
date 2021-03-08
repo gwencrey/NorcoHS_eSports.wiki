@@ -1,5 +1,5 @@
 ## School Appropriate Behavior
-> ⚠️ Keep in mind that this eSports program is a **school sanctioned activity**. All activities that take place should be treated as if you were at school. If it's not appropriate for school, it's not appropriate for any of the platforms used by this program. ⚠️ 
+> ⚠️ Keep in mind that this eSports program is a **school sanctioned activity**. All activities that take place should be treated as if you were at school. If it's not appropriate for school, it's not appropriate for any of the platforms used by this program. Coach reserves the right to update these guidelines as needed to reflect the values of the program. ⚠️ 
 
 ## Discord
 
@@ -21,10 +21,11 @@ Gamertags should follow the same guidelines. If your Discord nickname is unsavor
 
 Have a positive attitude! Passion is encouraged but should be appropriate. If anyone is getting overly heated, that player may be muted and/or subbed. 
 
+### Mid-game Interruptions
+
+Given that many of us are currently playing from home where interruptions often happen unexpectedly, consider your teammates. Be considerate of your teammates time and efforts. Players may be subbed if the team or coach doesn't feel that a player is giving a game its due attention.
+
 ## Post-Game
 
 Show good sportsmanship! Congratulate and/or thank the other team after each match. Think of it as shaking hands at the end of a match. This is expected.
 
-## Mid-game Interruptions
-
-Given that many of us are currently playing from home where interruptions often happen unexpectedly, consider your teammates. Be considerate of your teammates time and efforts. Players may be subbed if the team or coach doesn't feel that a player is giving a game its due attention.
