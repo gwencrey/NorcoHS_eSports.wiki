@@ -1,6 +1,6 @@
 > For game day rules see the most current information on the [PlayVS Match Day page](https://playvs.zendesk.com/hc/en-us/sections/360005157454-Match-Day).
 
-# FIFA21 (PS4 only)
+## FIFA21 (PS4 only)
 * Team size: 3
 * 2 week preseason
 * 9 week regular season 
@@ -15,7 +15,7 @@
     - Perhaps individual CIF championships 
   - If all 3 players players each have a console, then all Series will be played simultaneously. Else if all players are sharing 1 console, then Series will be played one at a time.
 
-# Madden21 (PS4 only)
+## Madden21 (PS4 only)
 * Team size: 3
 * 2 week preseason
 * 9 week regular season 
@@ -30,15 +30,15 @@
   - Perhaps individual CIF championships 
   - If all 3 players players each have a console, then all Series will be played simultaneously. Else if all players are sharing 1 console, then Series will be played one at a time.
 
-# Rocket League (Cross Platform)
+## Rocket League (Cross Platform)
 * Team size: 3
 * Games: Best of 5 
 * Pre-Season: 2-3 weeks
 * Season: 9 weeks long 
 * Post-Season: 3-5 weeks 
 
-# League of Legends
+## League of Legends
 
 
-# Smite
+## Smite
 * Teams of 5
