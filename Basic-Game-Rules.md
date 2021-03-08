@@ -1,3 +1,5 @@
+> For game day rules see the most current information on the [PlayVS Match Day page](https://playvs.zendesk.com/hc/en-us/sections/360005157454-Match-Day).
+
 # FIFA21 (PS4 only)
 * Team size: 3
 * 2 week preseason
