@@ -14,7 +14,7 @@
   - If we win 2 series, we win the overall match
   - Individual stats will also be taken 
     - Perhaps individual CIF championships 
-  - If all 3 players players each have a console, then all Series will be played simultaneously. Else if all players are sharing 1 console, then Series will be played one at a time.
+  - If all 3 players each have a console, then all Series will be played simultaneously. Else if all players are sharing 1 console, then Series will be played one at a time.
 
 ## Madden21 (PS4 only)
 > [PlayVS Madden21 Rulebook](https://playvs.zendesk.com/hc/en-us/articles/360058881373-PlayVS-Madden-NFL-21-Rulebook-High-School-)
@@ -30,7 +30,7 @@
   - If we win 2 series, we win the overall match
     - Individual stats will also be taken 
   - Perhaps individual CIF championships 
-  - If all 3 players players each have a console, then all Series will be played simultaneously. Else if all players are sharing 1 console, then Series will be played one at a time.
+  - If all 3 players each have a console, then all Series will be played simultaneously. Else if all players are sharing 1 console, then Series will be played one at a time.
 
 ## Rocket League (Cross Platform)
 > [PlayVS Rocket League Rulebook](https://playvs.zendesk.com/hc/en-us/articles/360042942573-PlayVS-Rocket-League-Rulebook-High-School-)
