@@ -7,6 +7,7 @@
 If you are new to our program, check out the following pages:
 
 * [Player Conduct](https://github.com/gwencrey/NorcoHS_eSports/wiki/Player-Conduct)
+* [Signing Up on PlayVS](https://github.com/gwencrey/NorcoHS_eSports/wiki/Signing-Up-on-PlayVS)
 * [League Structure](https://github.com/gwencrey/NorcoHS_eSports/wiki/League-Structure)
 * [Basic Game Rules](https://github.com/gwencrey/NorcoHS_eSports/wiki/Basic-Game-Rules)
 * [League Schedule](https://github.com/gwencrey/NorcoHS_eSports/wiki/League-Schedule)
