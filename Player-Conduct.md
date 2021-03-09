@@ -9,11 +9,11 @@ The `#general` chat is slotted for comments/questions that pertain to the progra
 
 For nonsense, see the `#channel-of-requirement`.
 
-✔️ Now that you've read our Player Conduct Guidelines, email coach for your Discord invitation! Happy chatting! 
-
 ### Your conduct in Discord is important!
 
 > ❗ Coach _can and will_ mute, kick, or ban you on Discord for inappropriate behavior! Watch yo self. 👀 
+
+✔️ Now that you've read our Player Conduct Guidelines, email coach for your Discord invitation! Happy chatting! 
 
 ## GamerTags
 
